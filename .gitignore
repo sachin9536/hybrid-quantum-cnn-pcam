@@ -1,0 +1,44 @@
+# ============================================================
+# Hybrid Quantum-CNN — .gitignore
+# ============================================================
+
+# --- PCam Dataset (too large for GitHub, ~15 GB) ---
+pcam_h5/
+pcam/
+
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# --- Virtual environments ---
+env1/
+env/
+venv/
+.venv/
+
+# --- Jupyter checkpoints ---
+.ipynb_checkpoints/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE ---
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
+
+# ============================================================
+# INCLUDE everything else:
+#   - All notebooks (.ipynb)
+#   - All Python source files (.py)
+#   - saved_results/ (model weights, metrics JSON, plots)
+#   - saved_results.zip
+#   - README, PROJECT_OVERVIEW, SHARING_GUIDE, RESULTS_SUMMARY
+# ============================================================
